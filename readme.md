@@ -75,6 +75,7 @@
 ### Databases
 
 - [Redis](https://github.com/tporadowski/redis) - Native port of Redis for Windows.
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ## Libraries
 
